@@ -1,0 +1,20 @@
+{
+  "sigiriya": {
+    "name": "Sigiriya Lion Rock",
+    "intro": "Defend the Lion Gate against ancient raiders approaching the rock fortress.",
+    "enemy_count": 4,
+    "reward": "Sigiriya Fresco Fragment"
+  },
+  "sri_pada": {
+    "name": "Sri Pada (Adam's Peak)",
+    "intro": "Protect pilgrims along the night path below, keeping the shrines peaceful and undisturbed.",
+    "enemy_count": 3,
+    "reward": "Sunrise Relic"
+  },
+  "ritigala": {
+    "name": "Ritigala Forest Monastery",
+    "intro": "Clear the raiders from the forest ruins and defend the old reservoirs.",
+    "enemy_count": 5,
+    "reward": "Ancient Bronze Seal"
+  }
+}

@@ -1,0 +1,6 @@
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+supabase==2.*
+pydantic-settings==2.*
+pytest
+httpx

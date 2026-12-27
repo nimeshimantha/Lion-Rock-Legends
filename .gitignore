@@ -1,0 +1,15 @@
+# Godot 4
+game/.godot/
+*.import
+
+# Python
+backend/.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
